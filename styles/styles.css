@@ -1,0 +1,397 @@
+/* =========================
+   RESET Y ESTILOS GENERALES
+   ========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Abel", Arial, sans-serif;
+    background-color: #F4F4F8;
+    color: #22253B;
+    line-height: 1.6;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+a {
+    color: #6C63FF;
+}
+
+h1, h2, h3 {
+    line-height: 1.2;
+}
+
+h1 {
+    font-size: 2.5rem;
+}
+
+h2 {
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-size: 1.3rem;
+}
+
+/* =========================
+   ENCABEZADO Y NAVEGACIÓN
+   ========================= */
+
+header {
+    background-color: #171A2E;
+    color: #F4F4F8;
+    padding: 20px 16px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+}
+
+.marca {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    text-align: center;
+}
+
+.marca img {
+    width: 75px;
+    height: 75px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+header h1 {
+    color: #E0B44C;
+    font-size: 1.8rem;
+}
+
+/* Navegación propia: compatible con Bootstrap */
+
+header nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+}
+
+header nav a {
+    display: inline-block;
+    color: #F4F4F8;
+    text-decoration: none;
+    font-size: 1rem;
+    padding: 8px 10px;
+    border-radius: 5px;
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+}
+
+header nav a:hover,
+header nav a:focus {
+    background-color: #6C63FF;
+    color: #FFFFFF;
+}
+
+header nav a:active {
+    background-color: #E0B44C;
+    color: #171A2E;
+    transform: scale(0.96);
+}
+
+/* =========================
+   CONTENIDO PRINCIPAL
+   ========================= */
+
+main {
+    width: min(1100px, 92%);
+    margin: 0 auto;
+    padding: 24px 0;
+}
+
+section,
+article {
+    margin-bottom: 24px;
+    padding: 20px;
+    background-color: #FFFFFF;
+    border-radius: 10px;
+}
+
+section {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+section h2,
+article h2 {
+    color: #171A2E;
+}
+
+p {
+    margin: 0;
+}
+
+/* =========================
+   IMÁGENES Y FIGURAS
+   ========================= */
+
+figure {
+    margin: 16px 0;
+    text-align: center;
+}
+
+figure img {
+    display: block;
+    margin: 0 auto;
+    border-radius: 8px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+figure img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 4px 12px rgba(23, 26, 46, 0.18);
+}
+
+/* =========================
+   GRID DE INICIO
+   ========================= */
+
+.inicio-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "bienvenida"
+        "imagen";
+    gap: 20px;
+    align-items: center;
+}
+
+.inicio-texto {
+    grid-area: bienvenida;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.inicio-imagen {
+    grid-area: imagen;
+}
+
+/* =========================
+   GRID DE PRODUCTOS
+   ========================= */
+
+.productos-intro {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "presentacion"
+        "foto";
+    gap: 20px;
+    align-items: center;
+}
+
+.productos-texto {
+    grid-area: presentacion;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.productos-imagen {
+    grid-area: foto;
+}
+
+/* =========================
+   GRID DE CATEGORÍAS
+   ========================= */
+
+.categorias {
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "cartas"
+        "accesorios"
+        "coleccion";
+    gap: 20px;
+}
+
+.categoria-cartas {
+    grid-area: cartas;
+}
+
+.categoria-accesorios {
+    grid-area: accesorios;
+}
+
+.categoria-coleccion {
+    grid-area: coleccion;
+}
+
+.categorias article {
+    margin-bottom: 0;
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* =========================
+   COMPONENTES BOOTSTRAP
+   ========================= */
+
+/* Tarjetas de productos */
+
+.tarjeta-producto {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tarjeta-producto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(23, 26, 46, 0.16);
+}
+
+/* Botones */
+
+.btn {
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.2s ease, box-shadow 0.3s ease;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+}
+
+.btn:focus {
+    box-shadow: 0 0 0 0.25rem rgba(108, 99, 255, 0.35);
+}
+
+.btn:active {
+    transform: scale(0.96);
+}
+
+/* Carruseles */
+
+.carousel {
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.carousel .carousel-control-prev,
+.carousel .carousel-control-next {
+    transition: opacity 0.3s ease;
+}
+
+.carousel .carousel-indicators button {
+    transition: opacity 0.3s ease, transform 0.3s ease;
+}
+
+.carousel .carousel-indicators button:focus {
+    outline: 2px solid #E0B44C;
+    outline-offset: 3px;
+}
+
+/* =========================
+   PIE DE PÁGINA
+   ========================= */
+
+footer {
+    background-color: #171A2E;
+    color: #F4F4F8;
+    text-align: center;
+    padding: 22px 16px;
+}
+
+footer a {
+    color: #E0B44C;
+    transition: color 0.3s ease, background-color 0.3s ease;
+}
+
+footer a:hover,
+footer a:focus {
+    color: #FFFFFF;
+    text-decoration: underline;
+}
+
+footer a:active {
+    color: #6C63FF;
+}
+
+footer nav {
+    margin-top: 12px;
+}
+
+/* =========================
+   RESPONSIVE DESKTOP
+   MOBILE FIRST
+   ========================= */
+
+@media (min-width: 1024px) {
+
+    header {
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+        padding: 24px 30px;
+    }
+
+    .marca {
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        text-align: left;
+    }
+
+    header h1 {
+        font-size: 2rem;
+    }
+
+    header nav ul {
+        gap: 12px;
+    }
+
+    header nav a {
+        font-size: 1.1rem;
+        padding: 10px 12px;
+    }
+
+    main {
+        padding: 32px 0;
+    }
+
+    /* Inicio: dos columnas */
+
+    .inicio-grid {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "bienvenida imagen";
+        gap: 32px;
+    }
+
+    /* Productos: dos columnas */
+
+    .productos-intro {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "presentacion foto";
+        gap: 32px;
+    }
+
+    /* Categorías: tres columnas */
+
+    .categorias {
+        grid-template-columns: repeat(3, 1fr);
+        grid-template-areas:
+            "cartas accesorios coleccion";
+        gap: 24px;
+    }
+}
