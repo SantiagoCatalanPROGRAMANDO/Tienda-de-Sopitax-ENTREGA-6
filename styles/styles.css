@@ -41,14 +41,13 @@ h3 {
 }
 
 /* =========================
-   ENCABEZADO Y NAVEGACIÓN
+   ENCABEZADO Y MARCA
    ========================= */
 
 header {
     background-color: #171A2E;
     color: #F4F4F8;
     padding: 20px 16px;
-
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -71,42 +70,52 @@ header {
     border-radius: 8px;
 }
 
-header h1 {
+header .marca h1 {
     color: #E0B44C;
     font-size: 1.8rem;
 }
 
-/* Navegación propia: compatible con Bootstrap */
+/* =========================
+   NAVBAR BOOTSTRAP
+   ========================= */
 
-header nav ul {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
+header .navbar {
+    width: 100%;
+    border-radius: 8px;
+}
+
+header .navbar-brand {
+    color: #E0B44C;
+    font-size: 1.3rem;
+}
+
+header .navbar-brand:hover {
+    color: #FFFFFF;
+}
+
+header .navbar-nav {
     gap: 8px;
-    list-style: none;
 }
 
-header nav a {
-    display: inline-block;
+header .navbar-nav .nav-link {
     color: #F4F4F8;
-    text-decoration: none;
-    font-size: 1rem;
-    padding: 8px 10px;
+    padding: 8px 12px;
     border-radius: 5px;
-    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
-header nav a:hover,
-header nav a:focus {
+header .navbar-nav .nav-link:hover,
+header .navbar-nav .nav-link:focus {
     background-color: #6C63FF;
     color: #FFFFFF;
 }
 
-header nav a:active {
-    background-color: #E0B44C;
-    color: #171A2E;
-    transform: scale(0.96);
+header .navbar-nav .nav-link.active {
+    color: #E0B44C;
+}
+
+header .navbar-toggler {
+    border-color: #E0B44C;
 }
 
 /* =========================
@@ -114,32 +123,27 @@ header nav a:active {
    ========================= */
 
 main {
-    width: min(1100px, 92%);
+    width: 92%;
+    max-width: 1100px;
     margin: 0 auto;
     padding: 24px 0;
 }
 
-section,
-article {
+main section,
+main article {
     margin-bottom: 24px;
     padding: 20px;
     background-color: #FFFFFF;
     border-radius: 10px;
 }
 
-section {
-    display: flex;
-    flex-direction: column;
-    gap: 16px;
-}
-
-section h2,
-article h2 {
+main section h2,
+main article h2 {
     color: #171A2E;
 }
 
 p {
-    margin: 0;
+    margin-bottom: 0;
 }
 
 /* =========================
@@ -251,8 +255,6 @@ figure img:hover {
    COMPONENTES BOOTSTRAP
    ========================= */
 
-/* Tarjetas de productos */
-
 .tarjeta-producto {
     transition: transform 0.3s ease, box-shadow 0.3s ease;
 }
@@ -280,7 +282,7 @@ figure img:hover {
     transform: scale(0.96);
 }
 
-/* Carruseles */
+/* Carrusel */
 
 .carousel {
     border-radius: 10px;
@@ -331,9 +333,17 @@ footer nav {
     margin-top: 12px;
 }
 
+footer nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+    list-style: none;
+}
+
 /* =========================
    RESPONSIVE DESKTOP
-   MOBILE FIRST
    ========================= */
 
 @media (min-width: 1024px) {
@@ -351,17 +361,18 @@ footer nav {
         text-align: left;
     }
 
-    header h1 {
+    header .marca h1 {
         font-size: 2rem;
     }
 
-    header nav ul {
-        gap: 12px;
+    header .navbar {
+        width: auto;
+        flex-grow: 1;
+        margin-left: 30px;
     }
 
-    header nav a {
-        font-size: 1.1rem;
-        padding: 10px 12px;
+    header .navbar-nav {
+        gap: 8px;
     }
 
     main {
@@ -393,5 +404,44 @@ footer nav {
         grid-template-areas:
             "cartas accesorios coleccion";
         gap: 24px;
+    }
+}
+
+/* =========================
+   AJUSTES PARA CELULARES
+   ========================= */
+
+@media (max-width: 575px) {
+
+    header {
+        padding: 16px 10px;
+    }
+
+    header .marca h1 {
+        font-size: 1.5rem;
+    }
+
+    main {
+        width: 94%;
+        padding: 16px 0;
+    }
+
+    main section,
+    main article {
+        padding: 15px;
+    }
+
+    .inicio-grid,
+    .productos-intro {
+        gap: 16px;
+    }
+
+    .galeria {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    footer {
+        padding: 20px 12px;
     }
 }

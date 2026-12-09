@@ -18,7 +18,7 @@
         integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
         crossorigin="anonymous">
 
-    <!-- CSS propio -->
+    <!-- CSS personalizado -->
     <link rel="stylesheet" href="styles/styles.css">
 </head>
 
@@ -31,7 +31,7 @@
             <h1>TIENDA DE TCG de Sopitax</h1>
         </div>
 
-        <!-- NAVBAR BOOTSTRAP -->
+        <!-- NAVBAR RESPONSIVE BOOTSTRAP -->
         <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
             <div class="container-fluid">
 
@@ -80,8 +80,9 @@
 
     </header>
 
-    <main>
+    <main class="container-fluid">
 
+        <!-- PRESENTACIÓN -->
         <section class="inicio-grid">
 
             <div class="inicio-texto">
@@ -96,13 +97,14 @@
             </div>
 
             <figure class="inicio-imagen">
-                <img src="assets/logo.jpg" alt="TIENDA DE TCG de Sopitax">
+                <img src="assets/logo.jpg"
+                    alt="Identidad visual de la Tienda de TCG de Sopitax">
                 <figcaption>TIENDA DE TCG de Sopitax.</figcaption>
             </figure>
 
         </section>
 
-        <!-- GALERÍA CON CAROUSEL BOOTSTRAP -->
+        <!-- GALERÍA BOOTSTRAP -->
         <section class="galeria container my-5">
 
             <h2 class="text-center mb-4">Galería de Yu-Gi-Oh!</h2>
@@ -159,7 +161,8 @@
 
                 <button class="carousel-control-prev" type="button"
                     data-bs-target="#galeriaSopitax"
-                    data-bs-slide="prev">
+                    data-bs-slide="prev"
+                    aria-label="Imagen anterior">
 
                     <span class="carousel-control-prev-icon" aria-hidden="true"></span>
                     <span class="visually-hidden">Anterior</span>
@@ -168,7 +171,8 @@
 
                 <button class="carousel-control-next" type="button"
                     data-bs-target="#galeriaSopitax"
-                    data-bs-slide="next">
+                    data-bs-slide="next"
+                    aria-label="Imagen siguiente">
 
                     <span class="carousel-control-next-icon" aria-hidden="true"></span>
                     <span class="visually-hidden">Siguiente</span>
@@ -185,10 +189,17 @@
 
         <p>&copy; 2026 TIENDA DE TCG de Sopitax. Todos los derechos reservados.</p>
 
-        <nav>
+        <nav aria-label="Redes sociales">
             <ul>
-                <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-                <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+                <li>
+                    <a href="https://www.instagram.com/"
+                        target="_blank" rel="noopener noreferrer">Instagram</a>
+                </li>
+
+                <li>
+                    <a href="https://www.youtube.com/"
+                        target="_blank" rel="noopener noreferrer">YouTube</a>
+                </li>
             </ul>
         </nav>
 
