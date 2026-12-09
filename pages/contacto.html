@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description" content="Contactá con la Tienda de TCG de Sopitax y conocé sus redes sociales y contenido de Yu-Gi-Oh!.">
+
     <title>TIENDA DE TCG de Sopitax | Contacto</title>
 
     <!-- Google Fonts -->
@@ -31,8 +33,8 @@
             <h1>TIENDA DE TCG de Sopitax</h1>
         </div>
 
-        <!-- NAVBAR BOOTSTRAP -->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <!-- NAVBAR RESPONSIVE BOOTSTRAP -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Navegación principal">
             <div class="container-fluid">
 
                 <a class="navbar-brand" href="../index.html">SOPITAX TCG</a>
@@ -80,60 +82,109 @@
 
     </header>
 
-    <main>
+    <main class="container-fluid">
 
-        <section>
+        <!-- PRESENTACIÓN DE CONTACTO -->
+        <section class="container my-5" aria-labelledby="titulo-contacto">
 
-            <h2>Contacto</h2>
+            <div class="row align-items-center g-4">
 
-            <p>
-                Si deseas obtener más información sobre la Tienda de Sopitax,
-                puedes comunicarte a través de sus redes sociales.
-            </p>
+                <div class="col-12 col-lg-6">
 
-            <figure>
-                <img src="../assets/telefijo.jpg"
-                    alt="Imagen representativa de contacto de la Tienda de Sopitax">
-                <figcaption>Contacto de la Tienda de Sopitax.</figcaption>
-            </figure>
+                    <h2 id="titulo-contacto">Contacto</h2>
+
+                    <p>
+                        Si deseas obtener más información sobre la Tienda de Sopitax,
+                        puedes comunicarte a través de sus redes sociales.
+                    </p>
+
+                    <p>
+                        Allí encontrarás novedades, publicaciones y contenido
+                        relacionado con el mundo de Yu-Gi-Oh!.
+                    </p>
+
+                </div>
+
+                <div class="col-12 col-lg-6">
+
+                    <figure class="text-center">
+
+                        <img src="../assets/telefijo.jpg"
+                            class="img-fluid rounded"
+                            alt="Imagen representativa de contacto de la Tienda de Sopitax">
+
+                        <figcaption class="mt-2">
+                            Contacto de la Tienda de Sopitax.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </div>
 
         </section>
 
-        <section>
+        <!-- REDES SOCIALES -->
+        <section class="container my-5" aria-labelledby="titulo-redes">
 
-            <h2>Redes sociales</h2>
+            <h2 id="titulo-redes" class="text-center mb-4">Redes sociales</h2>
 
-            <article>
-                <h3>Instagram</h3>
+            <div class="row justify-content-center g-4">
 
-                <p>
-                    Puedes seguir las novedades y publicaciones de la Tienda de TCG de Sopitax
-                    a través de Instagram.
-                </p>
+                <div class="col-12 col-md-6">
 
-                <a class="btn btn-dark" href="https://www.instagram.com/"
-                    target="_blank" rel="noopener noreferrer">
-                    Visitar Instagram
-                </a>
+                    <article class="card tarjeta-producto h-100">
 
-            </article>
+                        <div class="card-body text-center d-flex flex-column">
 
-            <article>
+                            <h3 class="card-title">Instagram</h3>
 
-                <h3>YouTube</h3>
+                            <p class="card-text">
+                                Puedes seguir las novedades y publicaciones de la
+                                Tienda de TCG de Sopitax a través de Instagram.
+                            </p>
 
-                <p>
-                    También puedes encontrar contenido relacionado con Yu-Gi-Oh!
-                    en su canal de YouTube.
-                </p>
+                            <a class="btn btn-dark mt-auto"
+                                href="https://www.instagram.com/"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Visitar Instagram
+                            </a>
 
-                <a class="btn btn-dark"
-                    href="https://www.youtube.com/@SopitaxYuGiOh"
-                    target="_blank" rel="noopener noreferrer">
-                    Visitar canal de YouTube
-                </a>
+                        </div>
 
-            </article>
+                    </article>
+
+                </div>
+
+                <div class="col-12 col-md-6">
+
+                    <article class="card tarjeta-producto h-100">
+
+                        <div class="card-body text-center d-flex flex-column">
+
+                            <h3 class="card-title">YouTube</h3>
+
+                            <p class="card-text">
+                                También puedes encontrar contenido relacionado con
+                                Yu-Gi-Oh! en el canal de YouTube de Sopitax.
+                            </p>
+
+                            <a class="btn btn-dark mt-auto"
+                                href="https://www.youtube.com/@SopitaxYuGiOh"
+                                target="_blank"
+                                rel="noopener noreferrer">
+                                Visitar canal de YouTube
+                            </a>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
 
         </section>
 
@@ -143,10 +194,23 @@
 
         <p>&copy; 2026 TIENDA DE TCG de Sopitax. Todos los derechos reservados.</p>
 
-        <nav>
+        <nav aria-label="Redes sociales">
             <ul>
-                <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-                <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+
+                <li>
+                    <a href="https://www.instagram.com/"
+                        target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.youtube.com/"
+                        target="_blank" rel="noopener noreferrer">
+                        YouTube
+                    </a>
+                </li>
+
             </ul>
         </nav>
 

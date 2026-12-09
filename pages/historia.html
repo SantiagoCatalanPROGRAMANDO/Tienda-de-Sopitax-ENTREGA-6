@@ -5,6 +5,8 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
+    <meta name="description" content="Conocé la historia, los objetivos y el proyecto de la Tienda de TCG de Sopitax, un espacio dedicado a la comunidad de Yu-Gi-Oh!.">
+
     <title>TIENDA DE TCG de Sopitax | Historia</title>
 
     <!-- Google Fonts -->
@@ -31,8 +33,8 @@
             <h1>TIENDA DE TCG de Sopitax</h1>
         </div>
 
-        <!-- NAVBAR BOOTSTRAP -->
-        <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <!-- NAVBAR RESPONSIVE BOOTSTRAP -->
+        <nav class="navbar navbar-expand-lg navbar-dark bg-dark" aria-label="Navegación principal">
             <div class="container-fluid">
 
                 <a class="navbar-brand" href="../index.html">SOPITAX TCG</a>
@@ -80,47 +82,161 @@
 
     </header>
 
-    <main>
+    <main class="container-fluid">
 
-        <section>
-            <h2>Nuestra historia</h2>
+        <!-- HISTORIA DEL PROYECTO -->
+        <section class="container my-5" aria-labelledby="titulo-historia">
 
-            <p>
-                La tienda de Sopitax nace como un proyecto relacionado con la comunidad
-                de Yu-Gi-Oh!, con el objetivo de ofrecer un espacio dedicado a
-                jugadores, coleccionistas y personas interesadas en el juego de cartas.
-            </p>
+            <div class="row align-items-center g-4">
 
-            <figure>
-                <img src="../assets/historia.jpg" alt="Imagen representativa de la historia de la Tienda de TCG de Sopitax">
-                <figcaption>Historia de la Tienda de TCG DE Sopitax.</figcaption>
-            </figure>
+                <div class="col-12 col-lg-6">
+
+                    <h2 id="titulo-historia">Nuestra historia</h2>
+
+                    <p>
+                        La tienda de Sopitax nace como un proyecto relacionado con la comunidad
+                        de Yu-Gi-Oh!, con el objetivo de ofrecer un espacio dedicado a
+                        jugadores, coleccionistas y personas interesadas en el juego de cartas.
+                    </p>
+
+                    <p>
+                        Buscamos acercar el mundo del TCG a más personas, ofreciendo un espacio
+                        donde puedan conocer productos, descubrir novedades y compartir su
+                        interés por Yu-Gi-Oh!.
+                    </p>
+
+                </div>
+
+                <div class="col-12 col-lg-6">
+
+                    <figure class="text-center">
+
+                        <img src="../assets/historia.jpg"
+                            class="img-fluid rounded"
+                            alt="Imagen representativa de la historia de la Tienda de TCG de Sopitax">
+
+                        <figcaption class="mt-2">
+                            Historia de la Tienda de TCG de Sopitax.
+                        </figcaption>
+
+                    </figure>
+
+                </div>
+
+            </div>
+
         </section>
 
-        <section>
-            <h2>Objetivo del proyecto</h2>
+        <!-- OBJETIVOS DEL PROYECTO -->
+        <section class="container my-5" aria-labelledby="titulo-objetivo">
 
-            <article>
-                <h3>Una comunidad para jugadores</h3>
+            <h2 id="titulo-objetivo" class="text-center mb-4">Objetivo del proyecto</h2>
 
-                <p>
-                    El proyecto busca reunir productos, información y contenido
-                    relacionado con Yu-Gi-Oh! en un mismo espacio.
-                </p>
-            </article>
+            <div class="row justify-content-center g-4">
+
+                <div class="col-12 col-md-10 col-lg-8">
+
+                    <article class="card tarjeta-producto h-100">
+
+                        <div class="card-body text-center">
+
+                            <h3 class="card-title">Una comunidad para jugadores</h3>
+
+                            <p class="card-text">
+                                El proyecto busca reunir productos, información y contenido
+                                relacionado con Yu-Gi-Oh! en un mismo espacio.
+                            </p>
+
+                            <p class="card-text">
+                                Queremos conectar a jugadores y coleccionistas, promoviendo
+                                el intercambio de conocimientos y el crecimiento de la
+                                comunidad TCG.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- IDENTIDAD DEL PROYECTO -->
+        <section class="container my-5" aria-labelledby="titulo-identidad">
+
+            <h2 id="titulo-identidad" class="text-center mb-4">Nuestra identidad</h2>
+
+            <div class="row g-4">
+
+                <div class="col-12 col-md-6">
+
+                    <article class="card tarjeta-producto h-100">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">Pasión por Yu-Gi-Oh!</h3>
+
+                            <p class="card-text">
+                                Nuestro proyecto está inspirado en el juego de cartas,
+                                sus estrategias, sus productos y la comunidad que lo rodea.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+                <div class="col-12 col-md-6">
+
+                    <article class="card tarjeta-producto h-100">
+
+                        <div class="card-body">
+
+                            <h3 class="card-title">Un espacio para todos</h3>
+
+                            <p class="card-text">
+                                Buscamos ofrecer un espacio accesible tanto para quienes
+                                recién comienzan como para jugadores experimentados
+                                y coleccionistas.
+                            </p>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
         </section>
 
     </main>
 
     <footer>
+
         <p>&copy; 2026 TIENDA DE TCG de Sopitax. Todos los derechos reservados.</p>
 
-        <nav>
+        <nav aria-label="Redes sociales">
             <ul>
-                <li><a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">Instagram</a></li>
-                <li><a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">YouTube</a></li>
+
+                <li>
+                    <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer">
+                        Instagram
+                    </a>
+                </li>
+
+                <li>
+                    <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">
+                        YouTube
+                    </a>
+                </li>
+
             </ul>
         </nav>
+
     </footer>
 
     <!-- Bootstrap JavaScript -->
